@@ -1,0 +1,1 @@
+import type { Metadata } from 'next'; import { PageTemplate } from '@/components/PageTemplate'; export const metadata:Metadata={title:'Wellness'}; export default function Page(){return <PageTemplate kind="wellness"/>}
