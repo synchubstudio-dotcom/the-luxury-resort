@@ -1,0 +1,1 @@
+export function SectionTitle({ eyebrow, title, text, light = false }: { eyebrow: string; title: string; text?: string; light?: boolean }) { return <div className="section-intro"><div><div className="eyebrow">{eyebrow}</div><h2 className="section-heading serif">{title}</h2></div>{text && <p className="copy" style={light ? { color: '#c3cfca' } : undefined}>{text}</p>}</div>; }
